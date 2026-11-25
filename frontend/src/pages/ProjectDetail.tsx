@@ -50,7 +50,7 @@ export default function ProjectDetail() {
           {(p.repo_url || p.demo_url) && (
             <div className="mt-12 flex flex-wrap gap-3">
               {p.repo_url && <ButtonLink to={p.repo_url} variant="ghost"><Code2 size={16} /> Code source</ButtonLink>}
-              {p.demo_url && <ButtonLink to={p.demo_url}><ExternalLink size={16} /> Voir la démo</ButtonLink>}
+              {p.demo_url && <ButtonLink to={p.demo_url}><ExternalLink size={16} /> Lien du site</ButtonLink>}
             </div>
           )}
         </article>

@@ -38,7 +38,7 @@ npm run dev                           # http://localhost:5173 (proxy vers Larave
 ### 3. Premiers pas
 1. Ouvre http://localhost:5173/admin/login et connecte-toi. Il n’existe pas d’identifiants par défaut : crée le compte avec `php artisan portfolio:create-admin`.
 2. **Profil** : nom, titre, accroche, présentation, objectifs, portrait, contacts.
-3. Les 11 projets initiaux sont préchargés et publiés ; Teranga Blog est signalé « en cours ». Tu peux les modifier depuis **Projets**. Sur chaque fiche, le code source et, lorsqu'une URL publique existe, le lien **Voir la démo** sont affichés côte à côte. Le blog contient trois articles initiaux modifiables depuis **Blog**. Tu peux aussi gérer le **Profil**, les **Catégories de compétences**, les **Compétences** et le **Parcours**.
+3. Les 11 projets initiaux sont préchargés et publiés ; Teranga Blog est signalé « en cours ». Tu peux les modifier depuis **Projets**. Sur chaque fiche, le code source et, lorsqu'une URL publique existe, le **Lien du site** sont affichés côte à côte. Le blog contient trois articles initiaux modifiables depuis **Blog**. Tu peux aussi gérer le **Profil**, les **Catégories de compétences**, les **Compétences** et le **Parcours**.
 4. Les projets et articles non publiés restent invisibles sur le site public. Une date future programme la publication d'un article.
 
 ## Assistant Shinoue AI

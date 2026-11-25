@@ -27,7 +27,7 @@ export const projectsCfg: ResourceConfig = {
     { key: 'cover_url', label: 'Image de couverture', type: 'image' },
     { key: 'screenshots', label: 'Captures d\'écran (URLs)', type: 'lines', hint: 'Téléverse dans Médias puis colle les URLs.' },
     { key: 'repo_url', label: 'Lien du code', type: 'url' },
-    { key: 'demo_url', label: 'Lien de la démo', type: 'url' },
+    { key: 'demo_url', label: 'Lien du site', type: 'url' },
     { key: 'sort_order', label: 'Ordre d\'affichage', type: 'number' },
     { key: 'published', label: 'Publié sur le site', type: 'bool' },
   ],

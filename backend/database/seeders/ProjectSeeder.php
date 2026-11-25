@@ -58,9 +58,9 @@ class ProjectSeeder extends Seeder
             ],
             [
                 'slug' => 'gestion-de-contacts-flask',
-                'title' => 'Gestion de Contacts — Application monolithique',
-                'summary' => 'Application Flask de gestion de contacts avec authentification, classement par tags et échanges de données CSV.',
-                'problem' => 'Centraliser les contacts dans un outil simple à administrer et à utiliser au quotidien.',
+                'title' => 'Répertoire téléphonique — gérer ses contacts simplement',
+                'summary' => 'Application Flask pensée pour retrouver, classer et gérer ses contacts facilement au quotidien.',
+                'problem' => 'Retrouver et mettre à jour rapidement un contact dans un répertoire organisé.',
                 'solution' => 'Une application monolithique Flask et SQLite qui regroupe les routes, la logique métier et l’accès aux données.',
                 'features' => [
                     'Connexion et déconnexion avec sessions et mots de passe hachés',
@@ -221,6 +221,19 @@ class ProjectSeeder extends Seeder
             $record = Project::firstOrCreate(['slug' => $project['slug']], $project);
             if (!$record->wasRecentlyCreated) {
                 $updates = [];
+                if (
+                    in_array($project['slug'], ['natur-hair', 'gestion-de-contacts-flask'], true)
+                    && $record->status !== 'completed'
+                ) {
+                    $updates['status'] = 'completed';
+                }
+                if ($project['slug'] === 'gestion-de-contacts-flask') {
+                    foreach (['title', 'summary', 'problem'] as $field) {
+                        if ($record->{$field} !== $project[$field]) {
+                            $updates[$field] = $project[$field];
+                        }
+                    }
+                }
                 if ($record->cover_url === null && $project['cover_url'] !== null) {
                     $updates['cover_url'] = $project['cover_url'];
                 }
