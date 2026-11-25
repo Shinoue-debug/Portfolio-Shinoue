@@ -3,6 +3,10 @@
 Frontend **React + Vite + TypeScript + Tailwind + Framer Motion**, backend **Laravel 13 (API REST + Sanctum)**, base **MySQL**.
 Tout le contenu public (profil, projets, compétences, parcours, blog) est lu depuis la base et administré depuis `/admin`. `php artisan migrate --seed` ajoute le profil, les compétences, le parcours, 11 fiches de projets initiales et trois articles de blog publiés. Les projets incluent ceux du portfolio historique `Portfolio-Shinoue`, les projets issus des dépôts publics et Teranga Blog marqué « en cours ». Le répertoire de contacts historique est représenté par sa version Flask ; les dépôts vides et les portfolios doublons ne sont pas ajoutés comme projets distincts.
 
+## Projets à découvrir
+- **Répertoire téléphonique — gérer ses contacts simplement** : application Flask pour retrouver, classer et gérer ses contacts. [Code source](https://github.com/Shinoue-debug/-repertoire-t-l-phonie-) · [Lien du site](https://shinoue-debug.github.io/-repertoire-t-l-phonie-/)
+- **Natur’Hair — Soin capillaire naturel** : [Lien du site](https://natur-hair-site.vercel.app/) · [Code source](https://github.com/Shinoue-debug/natur-hair-site).
+
 ```
 shinoue/
 ├─ frontend/   application React (site public + dashboard /admin + assistant Shinoue AI)

@@ -29,7 +29,7 @@ class ProjectSeeder extends Seeder
                 'cover_url' => '/projects/natur-hair-product.jpg',
                 'screenshots' => [],
                 'repo_url' => 'https://github.com/Shinoue-debug/natur-hair-site',
-                'demo_url' => null,
+                'demo_url' => 'https://natur-hair-site.vercel.app/',
                 'published' => true,
                 'sort_order' => 1,
             ],
