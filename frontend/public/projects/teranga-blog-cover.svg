@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+  <rect width="1200" height="600" fill="#f3f5f9"/>
+  <rect x="36" y="36" width="1128" height="528" rx="40" fill="#ffffff"/>
+  <circle cx="1050" cy="145" r="130" fill="#f97316" opacity=".10"/>
+  <circle cx="180" cy="470" r="110" fill="#0b1f3a" opacity=".06"/>
+  <image href="/projects/teranga-blog-logo.png" x="100" y="185" width="1000" height="280" preserveAspectRatio="xMidYMid meet"/>
+</svg>

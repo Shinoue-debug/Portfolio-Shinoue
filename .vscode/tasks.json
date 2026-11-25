@@ -1,0 +1,42 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Shinoue Portfolio",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"--prefix",
+				"frontend",
+				"run",
+				"dev",
+				"--",
+				"--host",
+				"0.0.0.0",
+				"--port",
+				"5174",
+				"--strictPort"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run Shinoue API",
+			"type": "shell",
+			"command": "cd backend && php artisan serve --host=127.0.0.1 --port=8000",
+			"isBackground": true,
+			"problemMatcher": [
+				{
+					"owner": "laravel-serve",
+					"pattern": {
+						"regexp": "^(?!)$"
+					},
+					"background": {
+						"activeOnStart": true,
+						"endsPattern": "Server running on"
+					}
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 250 244 236;       /* Crème */
+  --surface: 255 251 246;  /* Blanc cassé */
+  --ink: 24 18 17;         /* Noir profond */
+  --muted: 112 104 100;    /* Gris subtil */
+  --rose: 164 108 118;     /* Vieux rose */
+  --powder: 240 214 217;   /* Rose poudré */
+  --line: 230 218 210;
+  --glow: 255 184 198;     /* Accent lumineux */
+  color-scheme: light;
+}
+
+.dark {
+  --bg: 19 15 14;
+  --surface: 30 24 23;
+  --ink: 246 238 230;
+  --muted: 166 157 152;
+  --rose: 214 156 166;
+  --powder: 66 44 49;
+  --line: 52 43 41;
+  --glow: 255 184 198;
+  color-scheme: dark;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-bg text-ink font-sans antialiased;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  h1, h2, h3 { @apply font-display; letter-spacing: -0.01em; }
+  :focus-visible { outline: 2px solid rgb(var(--rose)); outline-offset: 3px; border-radius: 6px; }
+  ::selection { background: rgb(var(--powder)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
