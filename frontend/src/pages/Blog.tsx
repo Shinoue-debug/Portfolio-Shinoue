@@ -28,7 +28,7 @@ export default function Blog() {
 
   return (
     <Container className="py-16 md:py-24">
-      <SectionHeading title="Blog" intro="Notes, apprentissages et retours d'expérience." />
+      <SectionHeading title="Blog" intro="Articles et retours d’expérience autour du développement web, des projets numériques et des bonnes pratiques en cybersécurité." />
       <div className="mb-8 space-y-4">
         <div className="relative max-w-md">
           <Search size={16} className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-muted" />

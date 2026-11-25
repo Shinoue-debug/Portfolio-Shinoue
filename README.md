@@ -1,7 +1,7 @@
 # SHINOUE — Portfolio Full-Stack
 
 Frontend **React + Vite + TypeScript + Tailwind + Framer Motion**, backend **Laravel 13 (API REST + Sanctum)**, base **MySQL**.
-Tout le contenu public (profil, projets, compétences, parcours, blog) est lu depuis la base et administré depuis `/admin`. `php artisan migrate --seed` ajoute un profil minimal et 11 fiches de projets initiales, dont celles du portfolio historique `Portfolio-Shinoue`, les projets issus des dépôts publics et Teranga Blog marqué « en cours ». Le répertoire de contacts historique est représenté par sa version Flask ; les dépôts vides et les portfolios doublons ne sont pas ajoutés comme projets distincts.
+Tout le contenu public (profil, projets, compétences, parcours, blog) est lu depuis la base et administré depuis `/admin`. `php artisan migrate --seed` ajoute le profil, les compétences, le parcours, 11 fiches de projets initiales et trois articles de blog publiés. Les projets incluent ceux du portfolio historique `Portfolio-Shinoue`, les projets issus des dépôts publics et Teranga Blog marqué « en cours ». Le répertoire de contacts historique est représenté par sa version Flask ; les dépôts vides et les portfolios doublons ne sont pas ajoutés comme projets distincts.
 
 ```
 shinoue/
@@ -36,9 +36,9 @@ npm run dev                           # http://localhost:5173 (proxy vers Larave
 ```
 
 ### 3. Premiers pas
-1. Ouvre http://localhost:5173/admin/login et connecte-toi.
+1. Ouvre http://localhost:5173/admin/login et connecte-toi. Il n’existe pas d’identifiants par défaut : crée le compte avec `php artisan portfolio:create-admin`.
 2. **Profil** : nom, titre, accroche, présentation, objectifs, portrait, contacts.
-3. Les 11 projets initiaux sont préchargés et publiés ; Teranga Blog est signalé « en cours ». Tu peux les modifier depuis **Projets**. Sur chaque fiche, le code source et, lorsqu'une URL publique existe, le lien **Voir la démo** sont affichés côte à côte. Tu peux aussi créer des **Catégories de compétences**, **Compétences**, **Parcours** et articles de **Blog**.
+3. Les 11 projets initiaux sont préchargés et publiés ; Teranga Blog est signalé « en cours ». Tu peux les modifier depuis **Projets**. Sur chaque fiche, le code source et, lorsqu'une URL publique existe, le lien **Voir la démo** sont affichés côte à côte. Le blog contient trois articles initiaux modifiables depuis **Blog**. Tu peux aussi gérer le **Profil**, les **Catégories de compétences**, les **Compétences** et le **Parcours**.
 4. Les projets et articles non publiés restent invisibles sur le site public. Une date future programme la publication d'un article.
 
 ## Assistant Shinoue AI

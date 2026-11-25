@@ -16,5 +16,6 @@ class DatabaseSeeder extends Seeder
 
         $this->call(ProjectSeeder::class);
         $this->call(AboutContentSeeder::class);
+        $this->call(BlogSeeder::class);
     }
 }
