@@ -38,6 +38,14 @@ export default function Home() {
             <ButtonLink to="/projects">Voir mes projets</ButtonLink>
             <ButtonLink to="/contact" variant="ghost">Me contacter</ButtonLink>
           </motion.div>
+          <motion.blockquote {...rise(4)} className="mt-10 max-w-xl border-l-2 border-rose pl-5">
+            <p className="font-display text-xl italic text-muted">
+              « Aie de la détermination, ainsi tu dépasseras ta génération. »
+            </p>
+            <cite className="mt-3 block text-sm not-italic text-muted">
+              — Cheikh Ahmadou Bamba, <span className="italic">Kun Kaatiman</span>
+            </cite>
+          </motion.blockquote>
         </div>
 
         <motion.div {...rise(2)} className="mx-auto w-full max-w-xs md:max-w-none">
