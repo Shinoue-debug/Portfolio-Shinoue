@@ -91,8 +91,8 @@ class ProjectSeeder extends Seeder
                 'technologies' => ['HTML', 'CSS', 'JavaScript', 'Capteurs'],
                 'cover_url' => '/projects/poubelle-intelligente.jpeg',
                 'screenshots' => [],
-                'repo_url' => 'https://github.com/Shinoue-debug/Portfolio-Shinoue',
-                'demo_url' => $legacyDemoUrl,
+                'repo_url' => 'https://github.com/Shinoue-debug/Poubelle-Intelligente',
+                'demo_url' => null,
                 'published' => true,
                 'sort_order' => 4,
             ],
@@ -255,6 +255,14 @@ class ProjectSeeder extends Seeder
                         if ($record->{$field} !== $project[$field]) {
                             $updates[$field] = $project[$field];
                         }
+                    }
+                }
+                if ($project['slug'] === 'poubelle-intelligente') {
+                    if ($record->repo_url !== $project['repo_url']) {
+                        $updates['repo_url'] = $project['repo_url'];
+                    }
+                    if ($record->demo_url === $legacyDemoUrl) {
+                        $updates['demo_url'] = null;
                     }
                 }
                 if ($record->cover_url === null && $project['cover_url'] !== null) {
