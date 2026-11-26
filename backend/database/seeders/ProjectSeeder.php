@@ -215,6 +215,29 @@ class ProjectSeeder extends Seeder
                 'published' => true,
                 'sort_order' => 11,
             ],
+            [
+                'slug' => 'comptage-personnes',
+                'title' => 'Compteur de personnes — Tableau de bord IoT',
+                'summary' => 'Prototype de comptage des entrées et sorties avec Arduino UNO, deux capteurs ultrason et une interface Flask.',
+                'problem' => 'Suivre l’occupation d’une salle à partir des passages détectés à ses entrées et sorties.',
+                'solution' => 'Un sketch Arduino lit deux capteurs HC-SR04 et transmet les événements à une application Flask qui affiche l’effectif et les derniers passages.',
+                'features' => [
+                    'Détection des entrées et sorties par capteurs HC-SR04',
+                    'Comptage et journal des événements dans l’application Flask',
+                    'Tableau de bord web pour suivre l’occupation',
+                    'Commandes de test des LED, buzzers et servomoteurs',
+                    'Aperçu en ligne avec données fictives; les mesures réelles nécessitent l’Arduino connecté au serveur local',
+                ],
+                'category' => 'IoT',
+                'status' => 'experimental',
+                'technologies' => ['Python', 'Flask', 'Arduino UNO', 'C++', 'HC-SR04'],
+                'cover_url' => '/projects/comptage-personnes.svg',
+                'screenshots' => [],
+                'repo_url' => 'https://github.com/Shinoue-debug/comptage',
+                'demo_url' => 'https://shinoue-debug.github.io/comptage/',
+                'published' => true,
+                'sort_order' => 12,
+            ],
         ];
 
         foreach ($projects as $project) {

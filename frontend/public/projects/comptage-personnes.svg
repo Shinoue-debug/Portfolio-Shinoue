@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Compteur de personnes — aperçu du tableau de bord</title>
+  <desc id="desc">Illustration d’un tableau de bord IoT avec des indicateurs de passages et une courbe d’activité.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111d2d"/>
+      <stop offset="1" stop-color="#1b3450"/>
+    </linearGradient>
+    <linearGradient id="chart" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#68c7ee" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#68c7ee" stop-opacity=".08"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" rx="38" fill="url(#background)"/>
+  <circle cx="1050" cy="96" r="205" fill="#4a8fcb" opacity=".09"/>
+  <circle cx="112" cy="642" r="210" fill="#27b89e" opacity=".07"/>
+  <rect x="76" y="58" width="1048" height="584" rx="24" fill="#f3f6fa"/>
+  <rect x="76" y="58" width="1048" height="70" rx="24" fill="#fff"/>
+  <path d="M76 104h1048v24H76z" fill="#fff"/>
+  <rect x="101" y="77" width="34" height="34" rx="11" fill="#172436"/>
+  <text x="118" y="100" fill="#fff" font-family="Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">CP</text>
+  <text x="150" y="93" fill="#172436" font-family="Arial,sans-serif" font-size="17" font-weight="700">Compteur de personnes</text>
+  <text x="150" y="110" fill="#718095" font-family="Arial,sans-serif" font-size="10">Arduino UNO · Flask</text>
+  <rect x="929" y="78" width="168" height="31" rx="15" fill="#fff5df" stroke="#f1d8a2"/>
+  <text x="1013" y="98" fill="#815d1e" font-family="Arial,sans-serif" font-size="11" font-weight="700" text-anchor="middle">APERÇU DE DÉMONSTRATION</text>
+  <text x="111" y="177" fill="#4779ee" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">TABLEAU DE BORD IOT</text>
+  <text x="111" y="217" fill="#172436" font-family="Arial,sans-serif" font-size="34" font-weight="700">Les passages, en un regard.</text>
+  <text x="111" y="244" fill="#718095" font-family="Arial,sans-serif" font-size="13">Suivi des entrées et sorties par capteurs ultrason et application Flask.</text>
+  <rect x="111" y="266" width="978" height="35" rx="10" fill="#edf4ff" stroke="#dce7fa"/>
+  <circle cx="129" cy="283" r="8" fill="#4779ee"/>
+  <text x="129" y="287" fill="#fff" font-family="Arial,sans-serif" font-size="10" font-weight="700" text-anchor="middle">i</text>
+  <text x="145" y="287" fill="#415979" font-family="Arial,sans-serif" font-size="11">Valeurs fictives — l’aperçu ne reçoit pas de données de l’Arduino.</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="111" y="318" width="232" height="98" rx="14" fill="#fff" stroke="#e5eaf0"/>
+    <text x="131" y="344" fill="#718095" font-size="11">Personnes présentes</text>
+    <text x="131" y="388" fill="#172436" font-size="32" font-weight="700">18</text>
+    <circle cx="310" cy="344" r="14" fill="#edf2ff"/>
+    <text x="310" y="349" fill="#4779ee" font-size="15" text-anchor="middle">◎</text>
+    <rect x="358" y="318" width="232" height="98" rx="14" fill="#fff" stroke="#e5eaf0"/>
+    <text x="378" y="344" fill="#718095" font-size="11">Entrées aujourd’hui</text>
+    <text x="378" y="388" fill="#172436" font-size="32" font-weight="700">26</text>
+    <circle cx="557" cy="344" r="14" fill="#e7f7f3"/>
+    <text x="557" y="349" fill="#17a996" font-size="15" text-anchor="middle">↘</text>
+    <rect x="605" y="318" width="232" height="98" rx="14" fill="#fff" stroke="#e5eaf0"/>
+    <text x="625" y="344" fill="#718095" font-size="11">Sorties aujourd’hui</text>
+    <text x="625" y="388" fill="#172436" font-size="32" font-weight="700">8</text>
+    <circle cx="804" cy="344" r="14" fill="#fff3e5"/>
+    <text x="804" y="349" fill="#e99b46" font-size="15" text-anchor="middle">↗</text>
+    <rect x="852" y="318" width="237" height="98" rx="14" fill="#fff" stroke="#e5eaf0"/>
+    <text x="872" y="344" fill="#718095" font-size="11">Capacité indicative</text>
+    <text x="872" y="388" fill="#172436" font-size="32" font-weight="700">50</text>
+    <circle cx="1056" cy="344" r="14" fill="#fff0ef"/>
+    <text x="1056" y="349" fill="#df6e70" font-size="14" text-anchor="middle">⌂</text>
+  </g>
+  <rect x="111" y="434" width="585" height="177" rx="15" fill="#fff" stroke="#e5eaf0"/>
+  <text x="133" y="462" fill="#172436" font-family="Arial,sans-serif" font-size="14" font-weight="700">Flux de passages</text>
+  <text x="133" y="480" fill="#718095" font-family="Arial,sans-serif" font-size="10">Entrées et sorties · semaine de démonstration</text>
+  <path d="M145 569h515" stroke="#e5eaf0"/>
+  <g fill="#5d8af1">
+    <rect x="166" y="522" width="15" height="47" rx="4"/><rect x="234" y="499" width="15" height="70" rx="4"/>
+    <rect x="302" y="514" width="15" height="55" rx="4"/><rect x="370" y="482" width="15" height="87" rx="4"/>
+    <rect x="438" y="506" width="15" height="63" rx="4"/><rect x="506" y="534" width="15" height="35" rx="4"/>
+    <rect x="574" y="551" width="15" height="18" rx="4"/>
+  </g>
+  <g fill="#9dc8f6">
+    <rect x="185" y="540" width="15" height="29" rx="4"/><rect x="253" y="527" width="15" height="42" rx="4"/>
+    <rect x="321" y="534" width="15" height="35" rx="4"/><rect x="389" y="517" width="15" height="52" rx="4"/>
+    <rect x="457" y="530" width="15" height="39" rx="4"/><rect x="525" y="546" width="15" height="23" rx="4"/>
+    <rect x="593" y="557" width="15" height="12" rx="4"/>
+  </g>
+  <text x="167" y="590" fill="#718095" font-family="Arial,sans-serif" font-size="9">Lun</text>
+  <text x="235" y="590" fill="#718095" font-family="Arial,sans-serif" font-size="9">Mar</text>
+  <text x="303" y="590" fill="#718095" font-family="Arial,sans-serif" font-size="9">Mer</text>
+  <text x="371" y="590" fill="#718095" font-family="Arial,sans-serif" font-size="9">Jeu</text>
+  <text x="439" y="590" fill="#718095" font-family="Arial,sans-serif" font-size="9">Ven</text>
+  <text x="507" y="590" fill="#718095" font-family="Arial,sans-serif" font-size="9">Sam</text>
+  <text x="575" y="590" fill="#718095" font-family="Arial,sans-serif" font-size="9">Dim</text>
+  <rect x="711" y="434" width="378" height="177" rx="15" fill="#fff" stroke="#e5eaf0"/>
+  <text x="733" y="462" fill="#172436" font-family="Arial,sans-serif" font-size="14" font-weight="700">Derniers événements</text>
+  <circle cx="742" cy="493" r="4" fill="#17a996"/>
+  <text x="757" y="496" fill="#172436" font-family="Arial,sans-serif" font-size="11" font-weight="700">Entrée détectée</text>
+  <text x="757" y="512" fill="#718095" font-family="Arial,sans-serif" font-size="9">Effectif : 18 personnes</text>
+  <text x="1056" y="497" fill="#718095" font-family="Arial,sans-serif" font-size="9" text-anchor="end">10:42</text>
+  <path d="M733 526h333" stroke="#eef1f5"/>
+  <circle cx="742" cy="546" r="4" fill="#e99b46"/>
+  <text x="757" y="549" fill="#172436" font-family="Arial,sans-serif" font-size="11" font-weight="700">Sortie détectée</text>
+  <text x="757" y="565" fill="#718095" font-family="Arial,sans-serif" font-size="9">Effectif : 17 personnes</text>
+  <text x="1056" y="550" fill="#718095" font-family="Arial,sans-serif" font-size="9" text-anchor="end">10:38</text>
+  <path d="M733 579h333" stroke="#eef1f5"/>
+</svg>

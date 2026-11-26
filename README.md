@@ -1,10 +1,11 @@
 # SHINOUE — Portfolio Full-Stack
 
 Frontend **React + Vite + TypeScript + Tailwind + Framer Motion**, backend **Laravel 13 (API REST + Sanctum)**, base **MySQL**.
-Tout le contenu public (profil, projets, compétences, parcours, blog) est lu depuis la base et administré depuis `/admin`. `php artisan migrate --seed` ajoute le profil, les compétences, le parcours, 11 fiches de projets initiales et trois articles de blog publiés. Les projets incluent ceux du portfolio historique `Portfolio-Shinoue`, les projets issus des dépôts publics et Teranga Blog marqué « en cours ». Le répertoire de contacts historique est représenté par sa version Flask ; les dépôts vides et les portfolios doublons ne sont pas ajoutés comme projets distincts.
+Tout le contenu public (profil, projets, compétences, parcours, blog) est lu depuis la base et administré depuis `/admin`. `php artisan migrate --seed` ajoute le profil, les compétences, le parcours, 12 fiches de projets initiales et trois articles de blog publiés. Les projets incluent ceux du portfolio historique `Portfolio-Shinoue`, les projets issus des dépôts publics et Teranga Blog marqué « en cours ». Le répertoire de contacts historique est représenté par sa version Flask ; les dépôts vides et les portfolios doublons ne sont pas ajoutés comme projets distincts.
 
 ## Projets à découvrir
 - **Répertoire téléphonique — gérer ses contacts simplement** : application Flask pour retrouver, classer et gérer ses contacts. [Code source](https://github.com/Shinoue-debug/-repertoire-t-l-phonie-) · [Lien du site](https://shinoue-debug.github.io/-repertoire-t-l-phonie-/)
+- **Compteur de personnes — Tableau de bord IoT** : prototype Arduino et Flask avec aperçu d’interface statique (valeurs fictives). [Code source](https://github.com/Shinoue-debug/comptage) · [Aperçu de l’interface](https://shinoue-debug.github.io/comptage/)
 - **Natur’Hair — Soin capillaire naturel** : [Lien du site](https://natur-hair-site.vercel.app/) · [Code source](https://github.com/Shinoue-debug/natur-hair-site).
 
 ```
@@ -42,7 +43,7 @@ npm run dev                           # http://localhost:5173 (proxy vers Larave
 ### 3. Premiers pas
 1. Ouvre http://localhost:5173/admin/login et connecte-toi. Il n’existe pas d’identifiants par défaut : crée le compte avec `php artisan portfolio:create-admin`.
 2. **Profil** : nom, titre, accroche, présentation, objectifs, portrait, contacts.
-3. Les 11 projets initiaux sont préchargés et publiés ; Teranga Blog est signalé « en cours ». Tu peux les modifier depuis **Projets**. Sur chaque fiche, le code source et, lorsqu'une URL publique existe, le **Lien du site** sont affichés côte à côte. Le blog contient trois articles initiaux modifiables depuis **Blog**. Tu peux aussi gérer le **Profil**, les **Catégories de compétences**, les **Compétences** et le **Parcours**.
+3. Les 12 projets initiaux sont préchargés et publiés ; Teranga Blog est signalé « en cours ». Tu peux les modifier depuis **Projets**. Sur chaque fiche, le code source et, lorsqu'une URL publique existe, le **Lien du site** sont affichés côte à côte. L’aperçu du compteur est statique et montre des valeurs fictives; le comptage réel requiert le serveur Flask et l’Arduino connectés localement. Le blog contient trois articles initiaux modifiables depuis **Blog**. Tu peux aussi gérer le **Profil**, les **Catégories de compétences**, les **Compétences** et le **Parcours**.
 4. Les projets et articles non publiés restent invisibles sur le site public. Une date future programme la publication d'un article.
 
 ## Assistant Shinoue AI
