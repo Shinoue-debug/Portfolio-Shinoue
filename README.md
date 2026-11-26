@@ -6,6 +6,7 @@ Tout le contenu public (profil, projets, compétences, parcours, blog) est lu de
 ## Projets à découvrir
 - **Répertoire téléphonique — gérer ses contacts simplement** : application Flask pour retrouver, classer et gérer ses contacts. [Code source](https://github.com/Shinoue-debug/-repertoire-t-l-phonie-) · [Lien du site](https://shinoue-debug.github.io/-repertoire-t-l-phonie-/)
 - **Compteur de personnes — Tableau de bord IoT** : prototype Arduino et Flask avec aperçu d’interface statique (valeurs fictives). [Code source](https://github.com/Shinoue-debug/comptage) · [Aperçu de l’interface](https://shinoue-debug.github.io/comptage/)
+- **Poubelle intelligente — Prototype IoT** : interface d’ouverture sans contact en démonstration simulée. [Code source](https://github.com/Shinoue-debug/Poubelle-Intelligente) · [Aperçu de l’interface](https://shinoue-debug.github.io/Poubelle-Intelligente/)
 - **Natur’Hair — Soin capillaire naturel** : [Lien du site](https://natur-hair-site.vercel.app/) · [Code source](https://github.com/Shinoue-debug/natur-hair-site).
 
 ```

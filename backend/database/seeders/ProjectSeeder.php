@@ -92,7 +92,7 @@ class ProjectSeeder extends Seeder
                 'cover_url' => '/projects/poubelle-intelligente.jpeg',
                 'screenshots' => [],
                 'repo_url' => 'https://github.com/Shinoue-debug/Poubelle-Intelligente',
-                'demo_url' => null,
+                'demo_url' => 'https://shinoue-debug.github.io/Poubelle-Intelligente/',
                 'published' => true,
                 'sort_order' => 4,
             ],
@@ -262,7 +262,7 @@ class ProjectSeeder extends Seeder
                         $updates['repo_url'] = $project['repo_url'];
                     }
                     if ($record->demo_url === $legacyDemoUrl) {
-                        $updates['demo_url'] = null;
+                        $updates['demo_url'] = $project['demo_url'];
                     }
                 }
                 if ($record->cover_url === null && $project['cover_url'] !== null) {
