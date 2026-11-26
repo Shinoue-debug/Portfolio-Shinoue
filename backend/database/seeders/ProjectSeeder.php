@@ -109,7 +109,7 @@ class ProjectSeeder extends Seeder
                 'cover_url' => '/projects/surveillance-maritime.jpeg',
                 'screenshots' => [],
                 'repo_url' => 'https://github.com/Shinoue-debug/Portfolio-Shinoue',
-                'demo_url' => $legacyDemoUrl,
+                'demo_url' => '/sen-star-net',
                 'published' => true,
                 'sort_order' => 5,
             ],
@@ -143,7 +143,7 @@ class ProjectSeeder extends Seeder
                 'cover_url' => '/projects/sen-star-net.jpeg',
                 'screenshots' => [],
                 'repo_url' => 'https://github.com/Shinoue-debug/Portfolio-Shinoue',
-                'demo_url' => $legacyDemoUrl,
+                'demo_url' => '/sen-star-net',
                 'published' => true,
                 'sort_order' => 7,
             ],
@@ -238,6 +238,29 @@ class ProjectSeeder extends Seeder
                 'published' => true,
                 'sort_order' => 12,
             ],
+            [
+                'slug' => 'ataaba-site-vitrine',
+                'title' => 'Ataaba — Matériaux, maison & électronique',
+                'summary' => 'Vitrine intégrée au portfolio pour présenter les univers matériaux, électroménager et électronique d’Ataaba.',
+                'problem' => null,
+                'solution' => 'Une vitrine responsive avec catalogue illustré, filtres par univers et conseils pratiques, sans prix ni coordonnées inventés.',
+                'features' => [
+                    'Présentation des trois univers de vente',
+                    'Catalogue illustré de huit familles, filtrable par univers',
+                    'Quatre guides pratiques à lire sur les matériaux, la maison et l’électronique',
+                    'Photographies locales d’illustration',
+                    'Tarifs et disponibilités indiqués sur demande',
+                ],
+                'category' => 'Site vitrine',
+                'status' => 'in_progress',
+                'technologies' => ['React', 'TypeScript', 'CSS'],
+                'cover_url' => '/projects/ataaba-site-vitrine.svg',
+                'screenshots' => [],
+                'repo_url' => null,
+                'demo_url' => '/ataaba',
+                'published' => true,
+                'sort_order' => 13,
+            ],
         ];
 
         foreach ($projects as $project) {
@@ -252,6 +275,13 @@ class ProjectSeeder extends Seeder
                 }
                 if ($project['slug'] === 'gestion-de-contacts-flask') {
                     foreach (['title', 'summary', 'problem'] as $field) {
+                        if ($record->{$field} !== $project[$field]) {
+                            $updates[$field] = $project[$field];
+                        }
+                    }
+                }
+                if ($project['slug'] === 'ataaba-site-vitrine') {
+                    foreach (['solution', 'features'] as $field) {
                         if ($record->{$field} !== $project[$field]) {
                             $updates[$field] = $project[$field];
                         }
@@ -275,6 +305,9 @@ class ProjectSeeder extends Seeder
                     $record->update($updates);
                 }
             }
+
         }
+
+        Project::where('slug', 'sen-star-net')->update(['demo_url' => '/sen-star-net']);
     }
 }
