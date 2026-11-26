@@ -1,0 +1,97 @@
+.openssl-site {
+  --openssl-ink: #1c2a3a;
+  --openssl-muted: #748092;
+  --openssl-line: #e3e8ef;
+  --openssl-navy: #14283e;
+  --openssl-blue: #2874c8;
+  --openssl-blue-soft: #edf5fd;
+  min-height: 100vh;
+  color: var(--openssl-ink);
+  background: #f5f7fa;
+  font-family: Inter, "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+}
+.openssl-site *, .openssl-site *::before, .openssl-site *::after { box-sizing: border-box; }
+.openssl-site a { color: inherit; text-decoration: none; }
+.openssl-site button, .openssl-site textarea { font: inherit; }
+.openssl-site a:focus-visible, .openssl-site button:focus-visible, .openssl-site textarea:focus-visible { outline: 3px solid rgb(40 116 200 / 26%); outline-offset: 3px; }
+
+.openssl-header {
+  display: flex;
+  min-height: 72px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 0 clamp(20px, 5vw, 72px);
+  color: #eef4fa;
+  background: var(--openssl-navy);
+}
+.openssl-brand { display: inline-flex; align-items: center; gap: 10px; }
+.openssl-brand-mark { display: grid; width: 36px; height: 36px; place-items: center; border: 1px solid #52718f; border-radius: 10px; color: #8fc5ff; font-size: 19px; font-weight: 750; }
+.openssl-brand strong, .openssl-brand small { display: block; }
+.openssl-brand strong { font-size: 11px; letter-spacing: .16em; }
+.openssl-brand small { margin-top: 3px; color: #9eafbf; font-size: 8px; letter-spacing: .12em; }
+.openssl-back-link { color: #bdc9d6; font-size: 11px; font-weight: 650; }
+.openssl-back-link:hover { color: #fff; }
+
+.openssl-main { width: min(1050px, calc(100% - 40px)); margin: 0 auto; padding: 30px 0 64px; }
+.openssl-notice { display: flex; align-items: flex-start; gap: 12px; padding: 13px 15px; border: 1px solid #f0d7a8; border-radius: 8px; background: #fff9ec; }
+.openssl-notice-icon { display: grid; width: 23px; height: 23px; flex: 0 0 23px; place-items: center; border-radius: 50%; color: #fff; background: #bd812a; font-size: 12px; font-weight: 800; }
+.openssl-notice p { margin: 0; color: #76613c; font-size: 11px; line-height: 1.65; }
+.openssl-notice strong { color: #60491f; }
+.openssl-intro { padding: 38px 0 24px; }
+.openssl-eyebrow { margin: 0 0 8px; color: var(--openssl-blue); font-size: 9px; font-weight: 850; letter-spacing: .15em; }
+.openssl-intro h1 { margin: 0; color: var(--openssl-ink); font-size: clamp(29px, 4vw, 42px); font-weight: 720; letter-spacing: -.05em; }
+.openssl-intro > p:last-child { margin: 9px 0 0; color: var(--openssl-muted); font-size: 12px; }
+
+.openssl-workbench { overflow: hidden; border: 1px solid var(--openssl-line); border-radius: 10px; background: #fff; box-shadow: 0 8px 26px rgb(22 46 72 / 5%); }
+.openssl-controls { display: flex; align-items: end; justify-content: space-between; gap: 20px; padding: 18px 20px; border-bottom: 1px solid var(--openssl-line); }
+.openssl-control-label { display: block; margin-bottom: 7px; color: #6d7b8b; font-size: 9px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.openssl-format-tabs, .openssl-mode-tabs { display: flex; gap: 4px; padding: 3px; border: 1px solid var(--openssl-line); border-radius: 6px; background: #f7f9fb; }
+.openssl-format-tabs button, .openssl-mode-tabs button { min-height: 30px; padding: 0 11px; border: 0; border-radius: 4px; color: #677688; background: transparent; cursor: pointer; font-size: 10px; font-weight: 650; }
+.openssl-format-tabs button.is-active, .openssl-mode-tabs button.is-active { color: #fff; background: var(--openssl-navy); }
+.openssl-mode-control { flex: 0 0 auto; }
+.openssl-editor-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; }
+.openssl-editor { min-width: 0; padding: 20px; }
+.openssl-editor + .openssl-editor { border-left: 1px solid var(--openssl-line); }
+.openssl-editor > label, .openssl-result-heading label { color: var(--openssl-ink); font-size: 11px; font-weight: 750; }
+.openssl-editor textarea { display: block; width: 100%; min-height: 230px; margin-top: 10px; padding: 13px; resize: vertical; border: 1px solid #dfe5ec; border-radius: 7px; color: #23364a; background: #fbfcfe; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; line-height: 1.65; }
+.openssl-editor textarea:focus { border-color: #7eaddb; outline: none; box-shadow: 0 0 0 3px rgb(40 116 200 / 9%); background: #fff; }
+.openssl-editor textarea::placeholder { color: #a6b0bd; font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: 10px; }
+.openssl-result textarea { background: #f7fafe; }
+.openssl-result-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.openssl-copy-button { min-height: 27px; padding: 0 9px; border: 1px solid #dce5ed; border-radius: 5px; color: #506477; background: #fff; cursor: pointer; font-size: 9px; font-weight: 700; }
+.openssl-copy-button:disabled { cursor: not-allowed; opacity: .48; }
+.openssl-copy-button:not(:disabled):hover { border-color: #9ab9d6; color: var(--openssl-blue); }
+.openssl-editor-hint { display: block; margin-top: 7px; color: #8c98a6; font-size: 9px; }
+.openssl-form-footer { display: flex; min-height: 65px; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 20px; border-top: 1px solid var(--openssl-line); background: #fbfcfd; }
+.openssl-status { min-height: 17px; margin: 0; color: #8591a0; font-size: 10px; }
+.openssl-error { color: #a83e3e; }
+.openssl-success { color: #24744d; }
+.openssl-submit { display: inline-flex; min-height: 37px; align-items: center; gap: 10px; padding: 0 14px; border: 0; border-radius: 6px; color: #fff; background: var(--openssl-blue); cursor: pointer; font-size: 10px; font-weight: 750; }
+.openssl-submit:hover { background: #1d62ac; }
+
+.openssl-explainer { display: grid; grid-template-columns: minmax(200px, .7fr) 1.3fr; align-items: start; gap: 30px; margin-top: 18px; padding: 19px 21px; border: 1px solid var(--openssl-line); border-radius: 8px; background: #fff; }
+.openssl-explainer .openssl-eyebrow { margin-bottom: 6px; }
+.openssl-explainer h2 { margin: 0; color: var(--openssl-ink); font-size: 14px; letter-spacing: -.02em; }
+.openssl-explainer > p { margin: 1px 0 0; color: var(--openssl-muted); font-size: 10px; line-height: 1.65; }
+.openssl-footer { display: flex; min-height: 60px; align-items: center; justify-content: space-between; gap: 16px; padding: 0 clamp(20px, 5vw, 72px); border-top: 1px solid #e5e9ef; color: #8692a0; background: #fff; font-size: 8px; font-weight: 750; letter-spacing: .1em; }
+.openssl-footer a { color: #596c7f; font-size: 9px; font-weight: 650; letter-spacing: 0; }
+.openssl-footer a:hover { color: var(--openssl-blue); }
+
+@media (max-width: 680px) {
+  .openssl-main { width: min(100% - 28px, 520px); padding-top: 20px; }
+  .openssl-header { min-height: 64px; padding: 0 16px; }
+  .openssl-controls { align-items: stretch; flex-direction: column; padding: 15px; }
+  .openssl-editor-grid { grid-template-columns: 1fr; }
+  .openssl-editor { padding: 16px; }
+  .openssl-editor + .openssl-editor { border-top: 1px solid var(--openssl-line); border-left: 0; }
+  .openssl-editor textarea { min-height: 160px; }
+  .openssl-explainer { grid-template-columns: 1fr; gap: 8px; padding: 17px; }
+  .openssl-form-footer { align-items: flex-start; flex-direction: column; padding: 14px 16px; }
+  .openssl-submit { width: 100%; justify-content: center; }
+  .openssl-footer { min-height: 58px; padding: 0 16px; font-size: 7px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .openssl-site *, .openssl-site *::before, .openssl-site *::after { transition-duration: .01ms !important; }
+}

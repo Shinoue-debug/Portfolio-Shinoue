@@ -1,0 +1,148 @@
+.marine-site {
+  --marine-ink: #102a38;
+  --marine-navy: #0c2634;
+  --marine-panel: #fff;
+  --marine-muted: #73848b;
+  --marine-line: #e1e9e9;
+  --marine-teal: #168d8c;
+  --marine-teal-soft: #e6f4f2;
+  --marine-amber: #b77414;
+  min-height: 100vh;
+  color: var(--marine-ink);
+  background: #f2f6f6;
+  font-family: Inter, "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+}
+.marine-site *,
+.marine-site *::before,
+.marine-site *::after { box-sizing: border-box; }
+.marine-site a { color: inherit; text-decoration: none; }
+.marine-site button { color: inherit; font: inherit; }
+.marine-site a:focus-visible,
+.marine-site button:focus-visible { outline: 2px solid #e8ab3d; outline-offset: 3px; }
+
+.marine-header { display: flex; min-height: 76px; align-items: center; justify-content: space-between; gap: 24px; padding: 0 clamp(20px, 5vw, 72px); color: #eef7f7; background: var(--marine-navy); }
+.marine-brand { display: inline-flex; flex: 0 0 auto; align-items: center; gap: 10px; }
+.marine-brand-mark { display: grid; width: 38px; height: 38px; place-items: center; border: 1px solid #3c8084; border-radius: 50%; color: #64d2c4; font-family: Georgia, serif; font-size: 30px; line-height: 1; transform: rotate(-15deg); }
+.marine-brand strong { display: block; font-size: 12px; letter-spacing: .16em; }
+.marine-brand small { display: block; margin-top: 4px; color: #8ca6ae; font-size: 7px; letter-spacing: .15em; }
+.marine-nav { display: flex; align-items: center; gap: clamp(14px, 2.5vw, 34px); color: #acc0c4; font-size: 10px; }
+.marine-nav a { transition: color .2s ease; }
+.marine-nav a:hover { color: #72d9cb; }
+.marine-demo-chip { display: inline-flex; align-items: center; gap: 8px; padding: 8px 11px; border: 1px solid #4d6265; border-radius: 999px; color: #d7e3dd; font-size: 8px; font-weight: 800; letter-spacing: .11em; }
+.marine-demo-chip i,
+.marine-status-dot { width: 7px; height: 7px; border-radius: 50%; background: #e9b64b; box-shadow: 0 0 0 3px rgb(233 182 75 / 14%); }
+
+.marine-main { max-width: 1440px; margin: auto; padding: 27px clamp(18px, 4vw, 58px) 68px; }
+.marine-warning { display: flex; align-items: center; gap: 12px; padding: 12px 15px; border: 1px solid #f1d89f; border-radius: 5px; background: #fff8e9; }
+.marine-warning-icon { display: grid; width: 25px; height: 25px; flex: 0 0 25px; place-items: center; border-radius: 50%; color: #fff; background: #bb7a19; font-family: Georgia, serif; font-weight: 800; }
+.marine-warning p { margin: 0; color: #715522; font-size: 10px; line-height: 1.6; }
+.marine-warning strong { color: #5c4111; }
+.marine-heading { display: flex; align-items: end; justify-content: space-between; gap: 25px; padding: 31px 0 25px; }
+.marine-eyebrow { margin: 0 0 9px; color: #71858a; font-size: 8px; font-weight: 850; letter-spacing: .16em; }
+.marine-heading h1 { margin: 0; color: var(--marine-ink); font-size: clamp(27px, 3vw, 38px); font-weight: 680; letter-spacing: -.04em; }
+.marine-heading > div:first-child > p:last-child { margin: 8px 0 0; color: var(--marine-muted); font-size: 11px; }
+.marine-updated { display: inline-flex; align-items: center; gap: 9px; padding-bottom: 4px; color: var(--marine-muted); font-size: 9px; }
+.marine-updated strong { color: var(--marine-ink); font-variant-numeric: tabular-nums; }
+.marine-status-dot { width: 6px; height: 6px; }
+
+.marine-metrics-section { margin-bottom: 18px; }
+.marine-section-top,
+.marine-panel-heading { display: flex; align-items: end; justify-content: space-between; gap: 18px; margin-bottom: 14px; }
+.marine-section-top h2,
+.marine-panel-heading h2 { margin: 0; font-size: 15px; font-weight: 700; letter-spacing: -.02em; }
+.marine-layer-filters,
+.marine-periods { display: flex; align-items: center; gap: 4px; padding: 3px; border: 1px solid var(--marine-line); border-radius: 5px; background: #fff; }
+.marine-layer-filters button,
+.marine-periods button { min-height: 27px; padding: 0 10px; border: 0; border-radius: 3px; color: #74868a; background: transparent; cursor: pointer; font-size: 8px; }
+.marine-layer-filters button.is-active,
+.marine-periods button.is-active { color: #fff; background: var(--marine-navy); }
+.marine-metric-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 11px; }
+.marine-metric-card { min-height: 140px; padding: 15px 16px 13px; border: 1px solid var(--marine-line); border-radius: 5px; background: var(--marine-panel); box-shadow: 0 3px 12px rgb(14 48 59 / 3%); }
+.marine-metric-top { display: flex; align-items: center; justify-content: space-between; }
+.marine-metric-code { display: grid; min-width: 32px; height: 24px; place-items: center; padding: 0 6px; border-radius: 3px; color: #187b7b; background: var(--marine-teal-soft); font-size: 8px; font-weight: 850; letter-spacing: .08em; }
+.marine-measure-tag { color: #a4afb1; font-size: 7px; font-weight: 800; letter-spacing: .12em; }
+.marine-metric-card > p { margin: 12px 0 4px; color: #71848a; font-size: 9px; }
+.marine-metric-card > strong { display: block; color: var(--marine-ink); font-size: 26px; font-variant-numeric: tabular-nums; letter-spacing: -.04em; line-height: 1; }
+.marine-metric-card > strong small { margin-left: 4px; color: #73858a; font-size: 10px; font-weight: 550; letter-spacing: 0; }
+.marine-metric-foot { display: block; margin-top: 9px; color: #a0adaf; font-size: 8px; }
+
+.marine-dashboard-grid { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr); gap: 14px; margin-bottom: 14px; }
+.marine-panel { min-width: 0; padding: 18px; border: 1px solid var(--marine-line); border-radius: 5px; background: var(--marine-panel); box-shadow: 0 3px 12px rgb(14 48 59 / 3%); }
+.marine-panel-heading { align-items: center; margin-bottom: 14px; }
+.marine-panel-heading .marine-eyebrow { margin-bottom: 6px; }
+.marine-panel-heading h2 { font-size: 13px; }
+.marine-chart-summary { display: flex; align-items: baseline; gap: 9px; padding: 2px 0 0 4px; }
+.marine-chart-summary strong { color: var(--marine-ink); font-size: 23px; font-variant-numeric: tabular-nums; letter-spacing: -.04em; }
+.marine-chart-summary strong small { color: #71848a; font-size: 9px; font-weight: 550; letter-spacing: 0; }
+.marine-chart-summary > span { color: #87979b; font-size: 8px; }
+.marine-chart { display: block; width: 100%; margin-top: 1px; overflow: visible; }
+.marine-chart-grid { stroke: #e9eeee; stroke-width: 1; }
+.marine-chart-area { fill: url(#marine-chart-fill); }
+.marine-chart-line { fill: none; stroke: #168d8c; stroke-linecap: round; stroke-linejoin: round; stroke-width: 2.5; }
+.marine-chart-dot { fill: #fff; stroke: #168d8c; stroke-width: 2; }
+.marine-chart-value { fill: #317b7b; font-family: Inter, sans-serif; font-size: 8px; font-weight: 700; }
+.marine-chart-label { fill: #9aa8aa; font-family: Inter, sans-serif; font-size: 8px; }
+.marine-chart-note { margin: 5px 0 0; color: #96a4a6; font-size: 8px; line-height: 1.6; }
+.marine-map-count { color: #778a8e; font-size: 7px; font-weight: 850; letter-spacing: .1em; }
+.marine-map-svg { display: block; width: 100%; overflow: hidden; border-radius: 4px; }
+.marine-map-land { fill: #c9d6d1; }
+.marine-map-route { fill: none; stroke: #45cbc0; stroke-dasharray: 4 7; stroke-width: 1.5; }
+.marine-map-node > circle:first-child { fill: #113b4b; stroke: #80d5cd; stroke-width: 1.5; }
+.marine-map-node .marine-map-core { fill: #e9bd56; }
+.marine-map-node text { fill: #e9f4f2; font-family: Inter, sans-serif; font-size: 8px; font-weight: 800; letter-spacing: 1px; }
+.marine-map-node .marine-map-sub { fill: #9ab4b7; font-size: 7px; font-weight: 600; }
+.marine-map-label { fill: #8ca9ae; font-family: Inter, sans-serif; font-size: 7px; letter-spacing: 1px; }
+
+.marine-bottom-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(280px, .8fr); gap: 14px; }
+.marine-sensor-list { border-top: 1px solid var(--marine-line); }
+.marine-sensor-row { display: grid; grid-template-columns: 31px minmax(0, 1fr) auto auto; align-items: center; gap: 11px; min-height: 59px; border-bottom: 1px solid var(--marine-line); }
+.marine-sensor-icon { display: grid; width: 29px; height: 29px; place-items: center; border-radius: 4px; color: #228889; background: var(--marine-teal-soft); font-size: 19px; }
+.marine-sensor-name strong { display: block; color: var(--marine-ink); font-size: 9px; font-weight: 750; }
+.marine-sensor-name span { display: block; margin-top: 4px; color: #8a999d; font-size: 8px; }
+.marine-sensor-zone { color: #77888d; font-size: 8px; }
+.marine-sensor-state { display: inline-flex; align-items: center; gap: 5px; color: #987129; font-size: 8px; font-weight: 750; }
+.marine-sensor-state i { width: 5px; height: 5px; border-radius: 50%; background: #e0ad42; }
+.marine-event-count { display: grid; width: 24px; height: 24px; place-items: center; border-radius: 50%; color: #8b6722; background: #fff2d6; font-size: 8px; font-weight: 800; }
+.marine-event-row { display: flex; align-items: start; gap: 10px; padding: 13px 0; border-top: 1px solid var(--marine-line); }
+.marine-event-row > span { padding-top: 1px; color: #819398; font-size: 8px; font-variant-numeric: tabular-nums; }
+.marine-event-row p { flex: 1; margin: 0; }
+.marine-event-row strong { display: block; color: var(--marine-ink); font-size: 9px; font-weight: 750; }
+.marine-event-row small { display: block; margin-top: 4px; color: #8d9c9f; font-size: 8px; }
+.marine-event-row > i { padding: 4px 5px; border-radius: 3px; color: #987129; background: #fff5df; font-size: 6px; font-style: normal; font-weight: 850; letter-spacing: .08em; }
+.marine-event-note { margin: 8px 0 0; color: #9aa7a9; font-size: 8px; line-height: 1.6; }
+
+.marine-footer { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 17px clamp(20px, 5vw, 72px); border-top: 1px solid var(--marine-line); color: #839296; background: #fff; font-size: 8px; }
+.marine-footer > span:first-child { color: #4c666f; font-weight: 850; letter-spacing: .11em; }
+.marine-footer a { display: inline-flex; align-items: center; gap: 7px; color: #277d7d; font-weight: 700; }
+.marine-footer a svg { width: 14px; height: 14px; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.5; }
+
+@media (max-width: 900px) {
+  .marine-header { flex-wrap: wrap; padding-top: 13px; padding-bottom: 13px; }
+  .marine-nav { order: 3; width: 100%; justify-content: center; }
+  .marine-dashboard-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 620px) {
+  .marine-header { gap: 12px; padding: 13px 16px; }
+  .marine-demo-chip { margin-left: auto; padding: 7px 8px; font-size: 7px; }
+  .marine-nav { justify-content: flex-start; gap: 18px; overflow-x: auto; padding: 4px 0 2px; white-space: nowrap; }
+  .marine-main { padding: 18px 14px 43px; }
+  .marine-warning { align-items: start; padding: 10px; }
+  .marine-warning p { font-size: 9px; }
+  .marine-heading { align-items: start; flex-direction: column; gap: 13px; padding: 25px 0 20px; }
+  .marine-section-top { align-items: start; flex-direction: column; }
+  .marine-layer-filters { width: 100%; }
+  .marine-layer-filters button { flex: 1; }
+  .marine-metric-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .marine-metric-card { min-height: 132px; padding: 12px; }
+  .marine-metric-card > strong { font-size: 23px; }
+  .marine-panel { padding: 13px; }
+  .marine-panel-heading { align-items: start; flex-direction: column; gap: 10px; }
+  .marine-chart-panel .marine-panel-heading { flex-direction: row; align-items: center; }
+  .marine-periods { flex: 0 0 auto; }
+  .marine-periods button { padding: 0 7px; }
+  .marine-chart { margin-top: 10px; }
+  .marine-bottom-grid { grid-template-columns: 1fr; }
+  .marine-sensor-row { grid-template-columns: 29px minmax(0, 1fr) auto; gap: 8px; }
+  .marine-sensor-zone { display: none; }
+  .marine-footer { align-items: start; flex-direction: column; padding: 16px; }
+}

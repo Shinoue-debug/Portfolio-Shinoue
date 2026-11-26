@@ -19,6 +19,8 @@ const Contact = lazy(() => import('@/pages/Contact'));
 const NotFound = lazy(() => import('@/pages/NotFound'));
 const Ataaba = lazy(() => import('@/pages/Ataaba'));
 const SenStarNet = lazy(() => import('@/pages/SenStarNet'));
+const SurveillanceMaritime = lazy(() => import('@/pages/SurveillanceMaritime'));
+const OpensslCryptographie = lazy(() => import('@/pages/OpensslCryptographie'));
 
 const AdminLayout = lazy(() => import('@/admin/AdminLayout'));
 const Login = lazy(() => import('@/admin/Login'));
@@ -57,6 +59,8 @@ export default function App() {
             } />
             <Route path="/ataaba" element={<Ataaba />} />
             <Route path="/sen-star-net" element={<SenStarNet />} />
+            <Route path="/surveillance-maritime" element={<SurveillanceMaritime />} />
+            <Route path="/openssl-cryptographie" element={<OpensslCryptographie />} />
             <Route element={<ProfileProvider><PublicLayout /></ProfileProvider>}>
               <Route index element={<Home />} />
               <Route path="about" element={<About />} />

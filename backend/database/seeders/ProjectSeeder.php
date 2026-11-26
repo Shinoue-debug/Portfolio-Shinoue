@@ -99,34 +99,45 @@ class ProjectSeeder extends Seeder
             [
                 'slug' => 'surveillance-maritime',
                 'title' => 'Surveillance maritime — Capteurs météo',
-                'summary' => 'Solution de surveillance marine avec capteurs météo en temps réel.',
+                'summary' => 'Tableau de bord de démonstration pour illustrer le suivi de capteurs météo maritimes.',
                 'problem' => null,
-                'solution' => null,
-                'features' => ['Surveillance maritime', 'Données météo en temps réel', 'Démonstration vidéo dans le portfolio historique'],
+                'solution' => 'Une interface de surveillance maritime présentant des mesures simulées, sans connexion à des capteurs réels.',
+                'features' => [
+                    'Vue synthétique des mesures météo de démonstration',
+                    'Schéma illustratif de points de mesure maritimes',
+                    'Graphiques et états de capteurs simulés',
+                    'Avertissement visible : données fictives, non destinées à la navigation',
+                ],
                 'category' => 'IoT',
                 'status' => 'experimental',
                 'technologies' => ['HTML', 'CSS', 'JavaScript', 'Capteurs'],
                 'cover_url' => '/projects/surveillance-maritime.jpeg',
                 'screenshots' => [],
                 'repo_url' => 'https://github.com/Shinoue-debug/Portfolio-Shinoue',
-                'demo_url' => '/sen-star-net',
+                'demo_url' => '/surveillance-maritime',
                 'published' => true,
                 'sort_order' => 5,
             ],
             [
                 'slug' => 'openssl-cryptographie',
                 'title' => 'Projet OpenSSL — Cryptographie',
-                'summary' => 'Projet pédagogique sur les fondements de la cryptographie et la génération de clés RSA et AES.',
+                'summary' => 'Atelier pédagogique dans le navigateur pour encoder et décoder du texte en Base64, hexadécimal et URL.',
                 'problem' => null,
-                'solution' => null,
-                'features' => ['Étude des fondements de la cryptographie', 'Génération de clés RSA et AES'],
+                'solution' => 'Des transformations réversibles réalisées localement pour comprendre la différence entre encodage et chiffrement.',
+                'features' => [
+                    'Encodage et décodage Base64 compatible UTF-8',
+                    'Conversion texte et hexadécimal',
+                    'Encodage et décodage de composants URL',
+                    'Données traitées dans le navigateur, sans envoi au serveur',
+                    'Avertissement pédagogique : ces encodages ne chiffrent pas les données',
+                ],
                 'category' => 'Cryptographie',
                 'status' => 'experimental',
-                'technologies' => ['PHP', 'OpenSSL', 'Cryptographie'],
+                'technologies' => ['React', 'TypeScript', 'Base64', 'Hexadécimal', 'URL'],
                 'cover_url' => '/projects/openssl-cryptographie.jpeg',
                 'screenshots' => [],
                 'repo_url' => 'https://github.com/Shinoue-debug/Portfolio-Shinoue',
-                'demo_url' => $legacyDemoUrl,
+                'demo_url' => '/openssl-cryptographie',
                 'published' => true,
                 'sort_order' => 6,
             ],
@@ -167,17 +178,23 @@ class ProjectSeeder extends Seeder
             [
                 'slug' => 'site-vitrine-entreprise-tech',
                 'title' => 'Site vitrine — Entreprise technologique',
-                'summary' => 'Site responsive pour présenter une entreprise technologique.',
+                'summary' => 'Vitrine responsive d’Ataaba présentant ses univers matériaux, électroménager et électronique.',
                 'problem' => null,
-                'solution' => null,
-                'features' => ['Présentation d’une entreprise technologique', 'Mise en page responsive'],
+                'solution' => 'Une vitrine illustrée avec catalogue filtrable et guides pratiques, sans prix, stock ni coordonnées inventés.',
+                'features' => [
+                    'Présentation des univers matériaux, électroménager et électronique',
+                    'Catalogue illustré de huit familles, filtrable par univers',
+                    'Quatre guides pratiques',
+                    'Photographies locales d’illustration',
+                    'Tarifs et disponibilités à confirmer',
+                ],
                 'category' => 'Site vitrine',
                 'status' => 'completed',
-                'technologies' => ['HTML', 'CSS', 'JavaScript'],
-                'cover_url' => '/projects/site-vitrine-entreprise.jpeg',
+                'technologies' => ['React', 'TypeScript', 'CSS'],
+                'cover_url' => '/projects/ataaba-site-vitrine.svg',
                 'screenshots' => [],
                 'repo_url' => 'https://github.com/Shinoue-debug/Portfolio-Shinoue',
-                'demo_url' => $legacyDemoUrl,
+                'demo_url' => '/ataaba',
                 'published' => true,
                 'sort_order' => 9,
             ],
@@ -238,29 +255,6 @@ class ProjectSeeder extends Seeder
                 'published' => true,
                 'sort_order' => 12,
             ],
-            [
-                'slug' => 'ataaba-site-vitrine',
-                'title' => 'Ataaba — Matériaux, maison & électronique',
-                'summary' => 'Vitrine intégrée au portfolio pour présenter les univers matériaux, électroménager et électronique d’Ataaba.',
-                'problem' => null,
-                'solution' => 'Une vitrine responsive avec catalogue illustré, filtres par univers et conseils pratiques, sans prix ni coordonnées inventés.',
-                'features' => [
-                    'Présentation des trois univers de vente',
-                    'Catalogue illustré de huit familles, filtrable par univers',
-                    'Quatre guides pratiques à lire sur les matériaux, la maison et l’électronique',
-                    'Photographies locales d’illustration',
-                    'Tarifs et disponibilités indiqués sur demande',
-                ],
-                'category' => 'Site vitrine',
-                'status' => 'in_progress',
-                'technologies' => ['React', 'TypeScript', 'CSS'],
-                'cover_url' => '/projects/ataaba-site-vitrine.svg',
-                'screenshots' => [],
-                'repo_url' => null,
-                'demo_url' => '/ataaba',
-                'published' => true,
-                'sort_order' => 13,
-            ],
         ];
 
         foreach ($projects as $project) {
@@ -287,6 +281,27 @@ class ProjectSeeder extends Seeder
                         }
                     }
                 }
+                if ($project['slug'] === 'surveillance-maritime') {
+                    foreach (['summary', 'solution', 'features', 'demo_url'] as $field) {
+                        if ($record->{$field} !== $project[$field]) {
+                            $updates[$field] = $project[$field];
+                        }
+                    }
+                }
+                if ($project['slug'] === 'openssl-cryptographie') {
+                    foreach (['summary', 'solution', 'features', 'technologies', 'demo_url'] as $field) {
+                        if ($record->{$field} !== $project[$field]) {
+                            $updates[$field] = $project[$field];
+                        }
+                    }
+                }
+                if ($project['slug'] === 'site-vitrine-entreprise-tech') {
+                    foreach (['summary', 'solution', 'features', 'technologies', 'cover_url', 'demo_url'] as $field) {
+                        if ($record->{$field} !== $project[$field]) {
+                            $updates[$field] = $project[$field];
+                        }
+                    }
+                }
                 if ($project['slug'] === 'poubelle-intelligente') {
                     if ($record->repo_url !== $project['repo_url']) {
                         $updates['repo_url'] = $project['repo_url'];
@@ -308,6 +323,7 @@ class ProjectSeeder extends Seeder
 
         }
 
+        Project::where('slug', 'ataaba-site-vitrine')->delete();
         Project::where('slug', 'sen-star-net')->update(['demo_url' => '/sen-star-net']);
     }
 }
