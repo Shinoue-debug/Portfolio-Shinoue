@@ -24,7 +24,7 @@ export default function ProjectDetail() {
       {error && error.status !== 404 && <ErrorState error={error} onRetry={reload} />}
       {p && (
         <article className="max-w-3xl">
-          <div className="mb-4 flex flex-wrap items-center gap-3"><Badge>{p.category}</Badge><StatusBadge status={p.status} /></div>
+          <div className="mb-4 flex items-center"><StatusBadge status={p.status} /></div>
           <h1 className="text-5xl md:text-6xl">{p.title}</h1>
           <p className="mt-4 text-lg text-muted">{p.summary}</p>
           {p.cover_url && <img src={p.cover_url} alt={`Aperçu de ${p.title}`} className="mt-8 w-full rounded-3xl border border-line" />}
